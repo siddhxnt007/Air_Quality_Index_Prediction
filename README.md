@@ -74,7 +74,7 @@ AQI_Prediction/
 ├── eda.py                       # cleaning + exploratory analysis
 ├── train_model.py               # feature engineering, training, evaluation
 ├── recommendations.py           # AQI category + health advice
-├── requirement.txt
+├── requirements.txt
 └── README.md
 How to Run
 bash
@@ -84,7 +84,7 @@ venv\Scripts\activate          # Windows
 # source venv/bin/activate     # macOS / Linux
 
 # 2. Install dependencies
-pip install -r requirement.txt
+pip install -r requirements.txt
 
 # 3. Download city_day.csv from Kaggle and place it in the data/ folder
 
@@ -99,7 +99,3 @@ streamlit run app.py
 Tech Stack
 
 Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Streamlit
-
-Author
-
-Siddhant Selkar LinkedIn | GitHub | selkarsiddhant87@gmail.com
